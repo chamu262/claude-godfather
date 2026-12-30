@@ -16,6 +16,8 @@ one place, and gives Claude a short set of rules (skills) for running many sessi
 
 ## Quick start
 
+**Using an AI assistant?** Point it at [AGENTS.md](AGENTS.md), which has the full setup steps.
+
 Needs Node 18+ and bash. No packages to install.
 
 ```bash
